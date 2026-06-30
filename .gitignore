@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Generated warehouse and outputs
+warehouse.duckdb
+activate/output/
+
+# dbt artifacts
+transform/target/
+transform/dbt_packages/
+transform/logs/
+logs/
+
+# drt local state
+activate/.drt/

@@ -1,0 +1,13 @@
+name: data_loop
+version: "1.0.0"
+config-version: 2
+profile: data_loop
+
+model-paths: ["models"]
+
+models:
+  data_loop:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

@@ -1,0 +1,14 @@
+# Leg 3: drt activates the dbt mart to a local JSON file.
+# dbt run -> drt run: same DX, opposite direction.
+name: revenue_to_file
+description: "Activate the revenue_by_plan mart out to a JSON file"
+
+model: ref('revenue_by_plan')
+
+destination:
+  type: file
+  path: output/revenue_by_plan.json
+  format: json
+
+sync:
+  mode: full
